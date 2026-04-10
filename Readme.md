@@ -51,7 +51,7 @@ Ideal for:
 
 You’ll need:
 
-* An **n8n instance** (cloud or self-hosted)
+* An **[n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi)** (cloud or self-hosted)
 * **Zoho CRM OAuth2 credentials**
 * **People Data Labs API key**
 * **Google Gemini API credentials**
